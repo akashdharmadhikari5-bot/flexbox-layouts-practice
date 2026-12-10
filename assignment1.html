@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Assignment 1 - Flexbox</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        padding: 20px;
+      }
+      .parent {
+        display: flex;
+        background-color: #070707;
+        padding: 15px;
+        margin-bottom: 20px;
+      }
+      .child {
+        background-color: #ef0505;
+        color: white;
+        padding: 15px 20px;
+        font-size: 14px;
+      }
+      .yellow {
+        background-color: #edea05;
+      }
+      .yellow {
+        background-color: #e5f105;
+      }
+
+      .box-1 {
+        justify-content: flex-start;
+      }
+
+      .box-2 .child {
+        flex: 1;
+      }
+
+      .box-3 .child:first-child {
+        flex: 1;
+      }
+      .box-3 .child:last-child {
+        flex: 1;
+      }
+
+      .box-4 .child:first-child {
+        flex: 1;
+      }
+
+      .box-5 {
+        justify-content: flex-start;
+      }
+
+      .box-6 .yellow {
+        flex: 1;
+      }
+
+      .box-7 .blue {
+        flex: 1;
+      }
+      .box-7 .yellow {
+        flex: 1;
+      }
+
+      .box-8 {
+        flex-wrap: wrap;
+      }
+      .box-8 .yellow {
+        flex-basis: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>1.</h3>
+    <div class="parent box-1">
+      <div class="child">child</div>
+      <div class="child">This is some longer content</div>
+      <div class="child">child</div>
+    </div>
+
+    <h3>2.</h3>
+    <div class="parent box-2">
+      <div class="child">child</div>
+      <div class="child">child</div>
+      <div class="child">child</div>
+    </div>
+
+    <h3>3.</h3>
+    <div class="parent box-3">
+      <div class="child">child</div>
+      <div class="child">child</div>
+      <div class="child yellow">child</div>
+    </div>
+
+    <h3>4.</h3>
+    <div class="parent box-4">
+      <div class="child">child</div>
+      <div class="child">
+        Now this is a lot of content that goes here and to be honest we should
+        be wary of changes.
+      </div>
+      <div class="child yellow">child</div>
+    </div>
+
+    <h3>5.</h3>
+    <div class="parent box-5">
+      <div class="child">child</div>
+      <div class="child">child</div>
+      <div class="child">child</div>
+    </div>
+
+    <h3>6.</h3>
+    <div class="parent box-6">
+      <div class="child">child</div>
+      <div class="child">child</div>
+      <div class="child yellow">child</div>
+    </div>
+
+    <h3>7.</h3>
+    <div class="parent box-7">
+      <div class="child red">child</div>
+      <div class="child red">
+        And this is a lot of content, okay? Okay? And this is a lot of content,
+        okay? Okay? And this is a lot of content, okay? Okay? And this is a lot
+        of content, okay? Okay?
+      </div>
+      <div class="child yellow">child</div>
+    </div>
+
+    <h3>8.</h3>
+    <div class="parent box-8">
+      <div class="child">child</div>
+      <div class="child">child</div>
+      <div class="child yellow">child</div>
+    </div>
+  </body>
+</html>

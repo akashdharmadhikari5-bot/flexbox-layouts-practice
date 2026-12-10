@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Assignment 2 - Image Gallery</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        background: #fff;
+      }
+      .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        width: 500px;
+        gap: 15px;
+        padding: 15px;
+        border: 2px solid #000;
+      }
+      .gallery img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gallery">
+      <img src="./IMAGES/IMG1.jpg" alt="Gallery 1" />
+      <img src="./IMAGES/IMG2.jpg" alt="Gallery 2" />
+      <img src="./IMAGES/IMG3.jpg" alt="Gallery 3" />
+      <img src="./IMAGES/IMG4.jpg" alt="Gallery 4" />
+      <img src="./IMAGES/IMG5.jpg" alt="Gallery 5" />
+      <img src="./IMAGES/IMG6.jpg" alt="Gallery 6" />
+      <img src="./IMAGES/IMG7.jpg" alt="Gallery 7" />
+      <img src="./IMAGES/IMG8.jpg" alt="Gallery 8" />
+      <img src="./IMAGES/IMG9.jpg" alt="Gallery 9" />
+    </div>
+  </body>
+</html>

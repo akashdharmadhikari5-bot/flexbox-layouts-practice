@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 4 - Responsive Navbar</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      padding: 20px;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0d6b1a;
+      padding: 15px 25px;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    .search-box {
+      display: flex;
+      gap: 8px;
+    }
+    .search-box input {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 3px;
+    }
+    .search-box button {
+      padding: 6px 12px;
+      border: none;
+      border-radius: 3px;
+      background-color: white;
+      color: #0d6b1a;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Narrow Screens */
+    @media (max-width: 768px) {
+      .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+      }
+      .search-box {
+        width: 100%;
+      }
+      .search-box input {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#">Logo</a></li>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Services</a></li>
+    </ul>
+
+    <form class="search-box">
+      <input type="text" placeholder="Search">
+      <button type="submit">Go</button>
+    </form>
+  </nav>
+
+</body>
+</html>

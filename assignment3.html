@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 3 - Responsive Layout</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        color: white;
+        font-weight: bold;
+      }
+      body {
+        background-color: #f9d5dc;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        gap: 15px;
+      }
+      header,
+      footer {
+        background-color: #297f52;
+        padding: 20px;
+        text-align: center;
+      }
+      .main-wrapper {
+        display: flex;
+        flex: 1;
+        gap: 15px;
+      }
+      aside {
+        background-color: #297f52;
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+      article {
+        background-color: #a27736;
+        flex: 3;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 15px;
+      }
+      article h3 {
+        text-align: center;
+        margin-bottom: auto;
+        padding-top: 40px;
+      }
+      .image-row {
+        display: flex;
+        gap: 15px;
+      }
+      .img-box {
+        background-color: #b0a287;
+        flex: 1;
+        height: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      @media (max-width: 768px) {
+        .main-wrapper {
+          flex-direction: column;
+        }
+        aside {
+          display: none;
+        }
+        .image-row {
+          flex-direction: column;
+        }
+        article h3 {
+          padding-top: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>Header</header>
+
+    <div class="main-wrapper">
+      <aside>Aside</aside>
+      <article>
+        <h3>Article</h3>
+        <div class="image-row">
+          <div class="img-box">Image</div>
+          <div class="img-box">Image</div>
+          <div class="img-box">Image</div>
+        </div>
+      </article>
+    </div>
+
+    <footer>Footer</footer>
+  </body>
+</html>

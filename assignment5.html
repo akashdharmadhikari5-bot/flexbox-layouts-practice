@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 5 - Multi-Device Layout</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        padding: 15px;
+      }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        text-align: center;
+        font-weight: bold;
+      }
+      header {
+        background-color: #d3280d;
+        padding: 20px;
+        flex-basis: 100%;
+      }
+      .aside-1 {
+        background-color: #c1a311;
+        padding: 20px;
+        flex: 1;
+        order: 1;
+      }
+      main {
+        background-color: #0ebadc;
+        padding: 20px;
+        flex: 3;
+        order: 2;
+        text-align: left;
+        font-weight: normal;
+        line-height: 1.5;
+      }
+      .aside-2 {
+        background-color: #c1a311;
+        padding: 20px;
+        flex: 1;
+        order: 3;
+      }
+      footer {
+        background-color: #2bb74c;
+        padding: 20px;
+        flex-basis: 100%;
+        order: 4;
+      }
+
+      /* Tablet View */
+      @media (max-width: 900px) {
+        main {
+          flex-basis: 100%;
+          order: 1;
+        }
+        .aside-1 {
+          flex: 1;
+          order: 2;
+        }
+        .aside-2 {
+          flex: 1;
+          order: 3;
+        }
+      }
+
+      /* Mobile View */
+      @media (max-width: 600px) {
+        .aside-1,
+        .aside-2 {
+          display: none;
+        }
+        footer {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>Header</header>
+      <aside class="aside-1">Aside 1</aside>
+      <main>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quae explicatio
+        utilitatis habebit. Quae explicatio utilitatis habebit. Nemo enim ipsam
+        voluptatem quia voluptas sit aspernatur aut odit aut fugit.
+      </main>
+      <aside class="aside-2">Aside 2</aside>
+      <footer>Footer</footer>
+    </div>
+  </body>
+</html>
